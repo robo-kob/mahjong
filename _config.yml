@@ -7,8 +7,8 @@ app_short_name: "Mahjong"
 
 contact_email: "robokob.app@proton.me"
 
-baseurl: "/mahjong"
-url: "https://robo-kob.github.io"
+baseurl: ""
+url: "https://thousandsteps.app"
 
 markdown: kramdown
 kramdown:
