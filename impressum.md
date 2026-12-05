@@ -13,7 +13,7 @@ Kurt-Schumacher-Straße 74<br>
 67663 Kaiserslautern<br>
 Deutschland
 
-Die App wird unter dem Namen „robokob“ angeboten.
+Die App „{{ site.app_name }}“ wird von robokob angeboten.
 
 ## Kontakt
 

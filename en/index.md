@@ -23,7 +23,7 @@ Designed in the style of Japanese ink painting, with calm music and soft sounds.
 
 **In development, testing via TestFlight.**
 
-The plan: free to download, try everything for 14 days, then a one-time purchase. No subscription, no ads.
+Free to download and play: in every mode, levels 1–15 are open, plus the Daily Challenge in Classic and “Pairs”. A one-time purchase, the Full Version, unlocks everything else. No subscription, no ads.
 
 The app is made by one person in their spare time. Bug fixes and updates for new iOS versions will come, but not on a fixed schedule.
 

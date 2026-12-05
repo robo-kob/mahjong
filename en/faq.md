@@ -33,9 +33,9 @@ In December and January it snows on the home screen, in the Southern Hemisphere 
 
 Because a calm game doesn't need any of that. All games are created on your iPhone, and the music and images are part of the app. The app makes no internet connections and has no ads, no tracking and no accounts. More on this under [Privacy]({{ '/en/privacy/' | relative_url }}).
 
-### What happens after 14 days? {#after-14-days}
+### What is free? {#free}
 
-**Planned**, not in the app yet: you download the app for free and can try everything for 14 days. After that, a one-time purchase unlocks it for good. No subscription, no ads. The details will appear here once they are settled.
+The app is free to download. In every mode, levels 1–15 are open, plus the Daily Challenge in Classic and “Pairs” – with no time limit. A one-time purchase, the Full Version, unlocks everything else for good, also on your other devices with the same Apple Account and for your family through Family Sharing. No subscription, no ads. The App Store shows the price.
 
 ### I found a bug. {#bug}
 

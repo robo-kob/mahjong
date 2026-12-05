@@ -23,7 +23,7 @@ Gestaltet im Stil japanischer Tuschemalerei, mit ruhiger Musik und sanften Klän
 
 **In Entwicklung, Testphase über TestFlight.**
 
-Geplant ist: kostenlos laden, 14 Tage alles ausprobieren, dann ein einmaliger Kauf. Kein Abo, keine Werbung.
+Kostenlos laden und spielen: In jeder Spielart sind die Level 1–15 frei, dazu die Tages-Challenge in Klassisch und „Paare finden“. Ein einmaliger Kauf, die Vollversion, schaltet alles Übrige frei. Kein Abo, keine Werbung.
 
 Die App entsteht allein und in der Freizeit. Fehlerbehebungen und Anpassungen an neue iOS-Versionen kommen, aber nicht nach festem Plan.
 

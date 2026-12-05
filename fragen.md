@@ -33,9 +33,9 @@ Im Dezember und Januar schneit es auf dem Startbildschirm, auf der Südhalbkugel
 
 Weil ein ruhiges Spiel nichts davon braucht. Alle Partien entstehen auf dem iPhone, Musik und Bilder sind in der App enthalten. Die App baut keine Verbindung ins Internet auf, hat keine Werbung, kein Tracking und keine Konten. Mehr dazu unter [Datenschutz]({{ '/datenschutz/' | relative_url }}).
 
-### Was passiert nach 14 Tagen? {#nach-14-tagen}
+### Was ist kostenlos? {#kostenlos}
 
-**Geplant**, noch nicht in der App: Du lädst die App kostenlos und kannst 14 Tage lang alles ausprobieren. Danach schaltest du sie mit einem einmaligen Kauf dauerhaft frei. Kein Abo, keine Werbung. Wie es genau aussieht, steht hier, sobald es feststeht.
+Du lädst die App kostenlos. In jeder Spielart sind die Level 1–15 frei, dazu die Tages-Challenge in Klassisch und „Paare finden“ – ohne Zeitgrenze. Ein einmaliger Kauf, die Vollversion, schaltet alles Übrige dauerhaft frei, auch auf deinen anderen Geräten mit derselben Apple-ID und über die Familienfreigabe für deine Familie. Kein Abo, keine Werbung. Den Preis zeigt der App Store.
 
 ### Ich habe einen Fehler gefunden. {#fehler}
 

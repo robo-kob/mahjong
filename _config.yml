@@ -1,11 +1,11 @@
 # Webseite zur App: Handbuch, Support, Datenschutz (GitHub Pages, Jekyll)
 
-# Arbeitstitel – der Name der App steht nur hier.
-app_name: "Mahjong Meister"
+# Name der App – er steht nur hier.
+app_name: "Thousand Steps: Mahjong"
 # Name unter dem App-Symbol auf dem iPhone (so heißt die App auch in den iOS-Einstellungen).
-app_short_name: "Mahjong"
+app_short_name: "Thousand Steps"
 
-contact_email: "robokob.app@proton.me"
+contact_email: "feedback@thousandsteps.app"
 
 baseurl: ""
 url: "https://thousandsteps.app"
