@@ -1,0 +1,166 @@
+<!doctype html>
+{%- assign lang = page.lang | default: 'de' -%}
+{%- if lang == 'en' -%}{%- assign en_url = page.url -%}{%- assign de_url = page.alt -%}{%- else -%}{%- assign en_url = page.alt -%}{%- assign de_url = page.url -%}{%- endif %}
+<html lang="{{ lang }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>{{ page.title }}</title>
+  <meta name="description" content="{{ page.description }}">
+  <link rel="icon" type="image/png" sizes="32x32" href="{{ '/assets/icon/favicon-32.png' | relative_url }}">
+  <link rel="apple-touch-icon" href="{{ '/assets/icon/icon-180.png' | relative_url }}">
+  {% if page.alt %}<link rel="alternate" hreflang="en" href="{{ en_url | absolute_url }}">
+  <link rel="alternate" hreflang="de" href="{{ de_url | absolute_url }}">
+  <link rel="alternate" hreflang="x-default" href="{{ en_url | absolute_url }}">{% endif %}
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="{{ page.url | absolute_url }}">
+  <meta property="og:title" content="{{ page.title }}">
+  <meta property="og:description" content="{{ page.description }}">
+  <meta property="og:image" content="{{ '/assets/landing/' | append: lang | append: '/kopf.jpg' | absolute_url }}">
+  <meta property="og:locale" content="{% if lang == 'en' %}en_US{% else %}de_DE{% endif %}">
+  {% if site.app_store_live and page.banner %}<meta name="apple-itunes-app" content="app-id={{ site.app_store_id }}">{% endif %}
+  <style>
+    :root {
+      --bg: #f6f1e7; --band: #efe8da; --text: #1f2528; --muted: #4d5559; --soft: #5a6266;
+      --accent: #a63a28; --accent-hover: #7d2a1c; --line: #e3dccd; --edge: #d9d1c2; --card: #fffcf5;
+      --cta-bg: #1f2528; --cta-text: #f6f1e7; --cta-hover: #2c3438; --shadow: rgba(31, 37, 40, .13);
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #15191b; --band: #101315; --text: #e6e2da; --muted: #a3aaad; --soft: #a3aaad;
+        --accent: #e8836b; --accent-hover: #f2b3a3; --line: #343b3e; --edge: #343b3e; --card: #1c2123;
+        --cta-bg: #e6e2da; --cta-text: #15191b; --cta-hover: #ffffff; --shadow: rgba(0, 0, 0, .45);
+      }
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--bg); color: var(--text); overflow-wrap: anywhere;
+           font-family: -apple-system, system-ui, sans-serif; font-size: 1.0625rem; line-height: 1.6; }
+    h1, h2, h3 { font-family: ui-serif, "New York", Georgia, serif; font-weight: 600; line-height: 1.2; margin: 0; }
+    h1 { font-size: min(clamp(2.375rem, 5.4vw, 3.875rem), 12vw); }
+    h2 { font-size: min(clamp(1.6875rem, 3.4vw, 2.375rem), 10.5vw); }
+    p { margin: 0; }
+    a { color: var(--accent); }
+    a:hover { color: var(--accent-hover); }
+    img { max-width: 100%; height: auto; }
+    .wrap { max-width: 1080px; margin: 0 auto; padding: 0 20px; }
+    .muted { color: var(--muted); }
+    .small { font-size: .9375rem; color: var(--soft); }
+    .big { font-size: 1.125rem; color: var(--muted); }
+    .nw { white-space: nowrap; }
+
+    .top { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 4px 16px; padding-top: 18px; padding-bottom: 18px; }
+    .brand { display: flex; align-items: center; gap: 12px; text-decoration: none; color: var(--text);
+             font-family: ui-serif, "New York", Georgia, serif; font-size: 1.3125rem; font-weight: 600; }
+    .brand:hover { color: var(--text); }
+    .brand img { width: 40px; height: 40px; border-radius: 10px; flex: none; }
+    .lang { color: var(--muted); text-decoration: none; padding: 10px 0; }
+
+    .phone { display: block; width: 100%; border-radius: 22px; border: 1px solid var(--edge); box-shadow: 0 14px 34px var(--shadow); }
+    .card { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 24px; }
+    .cta { display: inline-flex; align-items: center; min-height: 3.125rem; padding: .4rem 1.5rem; border-radius: 12px;
+           background: var(--cta-bg); color: var(--cta-text); text-decoration: none; font-weight: 600; }
+    a.cta:hover { background: var(--cta-hover); color: var(--cta-text); }
+    .badge { display: inline-block; }
+    .badge img { display: block; height: 54px; width: auto; }
+
+    .hero { display: flex; flex-wrap: wrap; align-items: center; gap: 48px; padding-top: 40px; padding-bottom: 72px; }
+    .hero-text { flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 22px; }
+    .hero-img { flex: 0 1 300px; margin: 0 auto; max-width: 300px; width: 100%; }
+    .eyebrow { font-size: .9375rem; letter-spacing: .08em; text-transform: uppercase; color: var(--accent); font-weight: 600; }
+    .lead { font-size: 1.1875rem; color: var(--muted); max-width: 34em; }
+    .cta-box { display: flex; flex-direction: column; gap: 10px; align-items: flex-start; }
+
+    .band { background: var(--band); padding: 64px 0; }
+    .promises { display: flex; flex-wrap: wrap; gap: 20px; }
+    .promises .card { flex: 1 1 260px; display: flex; flex-direction: column; gap: 10px; }
+    .promises svg { color: var(--accent); flex: none; }
+    .promises h3 { font-size: 1.375rem; }
+
+    .modes { display: flex; flex-wrap: wrap; align-items: center; gap: 48px; padding-top: 88px; padding-bottom: 72px; }
+    .modes-text { flex: 1 1 440px; min-width: 0; display: flex; flex-direction: column; gap: 22px; }
+    .modes-list { display: flex; flex-direction: column; gap: 14px; }
+    .modes-note { color: var(--muted); padding-top: 16px; border-top: 1px solid var(--line); }
+    .pair { flex: 0 1 460px; display: flex; align-items: flex-start; gap: 16px; margin: 0 auto; max-width: 460px; width: 100%; }
+    .pair .phone { flex: 1 1 0; min-width: 0; }
+    .pair .phone:first-child { margin-top: 40px; }
+
+    .daily { display: flex; flex-wrap: wrap-reverse; align-items: center; gap: 48px; padding-top: 40px; padding-bottom: 72px; }
+    .daily-img { flex: 0 1 280px; margin: 0 auto; max-width: 280px; width: 100%; }
+    .daily-text { flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 22px; }
+    .more { display: flex; flex-wrap: wrap; gap: 16px; padding-top: 8px; }
+    .more .card { flex: 1 1 220px; }
+    .more h3 { font-size: 1.1875rem; margin-bottom: 6px; }
+    .more p { font-size: 1rem; color: var(--muted); }
+
+    .sets-band { padding: 72px 0; }
+    .stack { display: flex; flex-direction: column; gap: 28px; }
+    .intro { display: flex; flex-direction: column; gap: 14px; max-width: 40em; }
+    .sets { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 16px; }
+    .sets figure { margin: 0; }
+    .sets img { display: block; width: 100%; border-radius: 12px; }
+    .sets figcaption { font-size: .9375rem; color: var(--muted); padding-top: 8px; }
+
+    .look { padding: 72px 0 40px; }
+    .look h2 { padding-bottom: 20px; }
+    .shots { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 20px; justify-items: center; }
+    .shots .phone { max-width: 260px; }
+
+    .price { padding-top: 48px; padding-bottom: 72px; }
+    .price .card { padding: clamp(24px, 4vw, 48px); display: flex; flex-direction: column; gap: 24px; border-color: var(--edge); }
+    .tiers { display: flex; flex-wrap: wrap; gap: 20px; }
+    .tier { flex: 1 1 280px; min-width: 0; display: flex; flex-direction: column; gap: 8px; }
+    .tier.full { border-left: 3px solid var(--accent); padding-left: 20px; }
+    .tier h3 { font-size: 1.25rem; }
+    .why { font-family: ui-serif, "New York", Georgia, serif; font-size: 1.1875rem; font-style: italic; max-width: 40em; }
+
+    .faq { max-width: 800px; padding-bottom: 80px; }
+    .faq h2 { margin-bottom: 12px; }
+    details { border-bottom: 1px solid var(--line); }
+    summary { cursor: pointer; font-weight: 600; padding: 14px 0; min-height: 44px; }
+    details p { padding: 0 0 16px; color: var(--muted); }
+
+    .prose { max-width: 800px; padding-top: 32px; padding-bottom: 72px; }
+    .prose h2 { margin: 3.5rem 0 1rem; }
+    .prose h3 { font-size: 1.25rem; margin: 2rem 0 .5rem; }
+    .prose p { margin: 0 0 1rem; }
+    .prose .lead { margin: 1rem 0 1.5rem; }
+    .prose .small { margin-top: .75rem; }
+    .trailer { display: block; width: 100%; max-width: 300px; height: auto; aspect-ratio: 886 / 1920; object-fit: cover; background: #000;
+               border-radius: 22px; border: 1px solid var(--edge); box-shadow: 0 14px 34px var(--shadow); }
+    .facts { width: 100%; border-collapse: collapse; }
+    .facts th, .facts td { text-align: left; vertical-align: top; padding: .55rem 0; border-bottom: 1px solid var(--line); }
+    .facts th { width: 34%; padding-right: 1rem; font-weight: 600; }
+    .facts td { color: var(--muted); }
+    .quote { background: var(--card); border: 1px solid var(--line); border-left: 3px solid var(--accent); border-radius: 0 12px 12px 0; padding: 16px 20px; margin: 0 0 1rem; }
+    .quote p:last-child { margin-bottom: 0; }
+    .press-shots { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 16px; margin: 0 0 1rem; }
+    .press-shots a { display: block; }
+    .press-shots img { display: block; width: 100%; border-radius: 14px; border: 1px solid var(--edge); }
+    .press-icon { display: block; width: 128px; height: 128px; border-radius: 28px; }
+    @media (max-width: 36em) {
+      .facts, .facts tbody, .facts tr, .facts th, .facts td { display: block; width: auto; padding-right: 0; }
+      .facts th { border-bottom: 0; padding-bottom: 0; }
+      .facts td { padding-top: .1rem; }
+    }
+
+    footer { border-top: 1px solid var(--line); padding: 32px 0 48px; font-size: .9375rem; color: var(--soft); }
+    .foot { display: flex; flex-direction: column; gap: 14px; }
+    footer nav { display: flex; flex-wrap: wrap; gap: 4px 20px; }
+    footer a { color: var(--muted); }
+    footer nav a { padding: 6px 0; }
+  </style>
+</head>
+<body>
+  <header class="wrap top">
+    <a class="brand" href="{{ site.data.nav[lang][0].url | relative_url }}"><img src="{{ '/assets/icon/icon-180.png' | relative_url }}" alt="" width="40" height="40">{{ site.app_short_name }}</a>
+    {% if page.alt %}<a class="lang" href="{{ page.alt | relative_url }}" lang="{% if lang == 'en' %}de{% else %}en{% endif %}">{% if lang == 'en' %}Deutsch{% else %}English{% endif %}</a>{% endif %}
+  </header>
+  {% if page.prose %}<main class="wrap prose">
+{{ content }}
+  </main>{% else %}<main>
+{{ content }}
+  </main>{% endif %}
+  {% include footer.html studio=true %}
+</body>
+</html>

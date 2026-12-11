@@ -1,6 +1,6 @@
 de:
   - title: "Start"
-    url: "/"
+    url: "/de/"
   - title: "Handbuch"
     url: "/handbuch/"
   - title: "Fragen"
@@ -13,7 +13,7 @@ de:
     url: "/danksagung/"
 en:
   - title: "Home"
-    url: "/en/"
+    url: "/"
   - title: "Manual"
     url: "/en/manual/"
   - title: "FAQ"

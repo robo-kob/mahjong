@@ -7,6 +7,14 @@ app_short_name: "Thousand Steps"
 
 contact_email: "feedback@thousandsteps.app"
 
+# App Store: Umschalten = diese eine Zeile auf true.
+# false: Knopf „Coming January 2027“ / „Ab Januar 2027“ ohne Link, kein Smart App Banner, Presseseite „coming soon“ / „folgt“.
+# true:  offizielles Badge (assets/badges/app-store-badge-en.svg, …-de.svg) mit Link auf app_store_url, Smart App Banner.
+app_store_live: false
+app_store_id: "6836356329"
+# Kampagnenlink mit ct=landing; vor dem Umschalten eintragen.
+app_store_url: ""
+
 baseurl: ""
 url: "https://thousandsteps.app"
 
@@ -28,6 +36,6 @@ defaults:
 
 exclude:
   - README.md
-  - store
   - .claude
   - .gitignore
+  - auftraege
