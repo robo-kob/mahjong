@@ -5,14 +5,16 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{% if page.title and page.url != '/' and page.url != '/en/' %}{{ page.title }} · {% endif %}{{ site.app_name }}</title>
   {% if page.description %}<meta name="description" content="{{ page.description }}">{% endif %}
+  <link rel="icon" type="image/png" sizes="32x32" href="{{ '/assets/icon/favicon-32.png' | relative_url }}">
+  <link rel="apple-touch-icon" href="{{ '/assets/icon/icon-180.png' | relative_url }}">
   {% if page.alt %}<link rel="alternate" hreflang="{% if page.lang == 'en' %}de{% else %}en{% endif %}" href="{{ page.alt | relative_url }}">{% endif %}
   <style>
     :root {
-      --bg: #f6f3ec; --text: #22282b; --muted: #5b6468; --accent: #2f6b5a;
+      --bg: #f6f1e7; --text: #1f2528; --muted: #5b6468; --accent: #a63a28; --accent-hover: #7d2a1c;
       --line: #d9d3c7; --card: #fffdf8;
     }
     @media (prefers-color-scheme: dark) {
-      :root { --bg: #15191b; --text: #e6e2da; --muted: #a3aaad; --accent: #8cc7b3;
+      :root { --bg: #15191b; --text: #e6e2da; --muted: #a3aaad; --accent: #e8836b; --accent-hover: #f2b3a3;
               --line: #343b3e; --card: #1c2123; }
     }
     * { box-sizing: border-box; }
@@ -21,7 +23,8 @@
     .wrap { max-width: 44rem; margin: 0 auto; padding: 0 16px; }
     header { border-bottom: 1px solid var(--line); padding: 1rem 0 .75rem; }
     .brand { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; }
-    .brand a.name { font-family: ui-serif, "New York", Georgia, serif; font-size: 1.35rem; color: var(--text); text-decoration: none; }
+    .brand a.name { display: inline-flex; align-items: center; gap: .55rem; font-family: ui-serif, "New York", Georgia, serif; font-size: 1.35rem; color: var(--text); text-decoration: none; }
+    .brand a.name img { width: 32px; height: 32px; border-radius: 7px; flex: none; }
     nav ul { list-style: none; margin: .5rem 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: .25rem 1.1rem; }
     nav a { color: var(--muted); text-decoration: none; }
     nav a[aria-current="page"] { color: var(--text); font-weight: 600; }
@@ -31,6 +34,7 @@
     h2 { font-size: 1.4rem; margin-top: 2.2rem; padding-top: .5rem; border-top: 1px solid var(--line); }
     h3 { font-size: 1.15rem; margin-top: 1.6rem; }
     a { color: var(--accent); }
+    a:hover { color: var(--accent-hover); }
     img { max-width: 100%; height: auto; border-radius: 12px; }
     img.shot { display: block; width: 300px; margin: 1.25rem auto; border: 1px solid var(--line); }
     img.tiles { display: block; margin: .75rem 0; border-radius: 8px; }
@@ -50,7 +54,7 @@
   <header>
     <div class="wrap">
       <div class="brand">
-        <a class="name" href="{{ items[0].url | relative_url }}">{{ site.app_name }}</a>
+        <a class="name" href="{{ items[0].url | relative_url }}"><img src="{{ '/assets/icon/icon-64.png' | relative_url }}" alt="" width="32" height="32">{{ site.app_name }}</a>
         {% if page.alt %}<a href="{{ page.alt | relative_url }}" lang="{% if lang == 'en' %}de{% else %}en{% endif %}">{% if lang == 'en' %}Deutsch{% else %}English{% endif %}</a>{% endif %}
       </div>
       <nav aria-label="{% if lang == 'en' %}Main{% else %}Hauptmenü{% endif %}">
