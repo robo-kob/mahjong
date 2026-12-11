@@ -48,6 +48,8 @@
     .toc { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: .75rem 1.25rem; }
     footer { border-top: 1px solid var(--line); color: var(--muted); font-size: .9rem; padding: 1rem 0 2rem; }
     footer a { color: var(--muted); }
+    footer nav { display: flex; flex-wrap: wrap; gap: .25rem 1.1rem; margin-bottom: .5rem; }
+    footer p { margin: 0; }
   </style>
 </head>
 <body>
@@ -71,10 +73,6 @@
   <main class="wrap">
     {{ content }}
   </main>
-  <footer>
-    <div class="wrap">
-      {% if lang == 'en' %}Contact{% else %}Kontakt{% endif %}: <a href="mailto:{{ site.contact_email }}">{{ site.contact_email }}</a> · <a href="{{ '/impressum/' | relative_url }}">{% if lang == 'en' %}Legal notice (German){% else %}Impressum{% endif %}</a>
-    </div>
-  </footer>
+  {% include footer.html %}
 </body>
 </html>

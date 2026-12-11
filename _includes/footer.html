@@ -1,0 +1,25 @@
+{% assign lang = page.lang | default: 'de' %}
+  <footer>
+    <div class="wrap foot">
+      {% if include.studio %}<p>{% if lang == 'en' %}robokob is a one-person studio from Germany. Thousand Steps is its first game.{% else %}robokob ist ein Ein-Personen-Studio aus Deutschland. Thousand Steps ist das erste Spiel.{% endif %}</p>{% endif %}
+      <nav aria-label="{% if lang == 'en' %}Footer{% else %}Fußzeile{% endif %}">
+        {% if lang == 'en' %}
+        <a href="{{ '/en/manual/' | relative_url }}">Manual</a>
+        <a href="{{ '/en/faq/' | relative_url }}">FAQ</a>
+        <a href="{{ '/en/support/' | relative_url }}">Support</a>
+        <a href="{{ '/en/privacy/' | relative_url }}">Privacy</a>
+        <a href="{{ '/impressum/' | relative_url }}" hreflang="de">Imprint</a>
+        <a href="{{ '/press/' | relative_url }}">Press</a>
+        {% else %}
+        <a href="{{ '/handbuch/' | relative_url }}">Handbuch</a>
+        <a href="{{ '/fragen/' | relative_url }}">Fragen</a>
+        <a href="{{ '/support/' | relative_url }}">Support</a>
+        <a href="{{ '/datenschutz/' | relative_url }}">Datenschutz</a>
+        <a href="{{ '/impressum/' | relative_url }}">Impressum</a>
+        <a href="{{ '/de/presse/' | relative_url }}">Presse</a>
+        {% endif %}
+        {% if page.alt %}<a href="{{ page.alt | relative_url }}" lang="{% if lang == 'en' %}de{% else %}en{% endif %}">{% if lang == 'en' %}Deutsch{% else %}English{% endif %}</a>{% endif %}
+      </nav>
+      <p><a href="mailto:{{ site.contact_email }}">{{ site.contact_email }}</a> · <span class="nw">©&nbsp;2026 robokob</span></p>
+    </div>
+  </footer>
