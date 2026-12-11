@@ -31,3 +31,4 @@ exclude:
   - store
   - .claude
   - .gitignore
+  - auftraege
