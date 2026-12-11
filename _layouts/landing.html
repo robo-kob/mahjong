@@ -34,7 +34,7 @@
       }
     }
     * { box-sizing: border-box; }
-    body { margin: 0; background: var(--bg); color: var(--text); overflow-wrap: break-word;
+    body { margin: 0; background: var(--bg); color: var(--text); overflow-wrap: anywhere;
            font-family: -apple-system, system-ui, sans-serif; font-size: 1.0625rem; line-height: 1.6; }
     h1, h2, h3 { font-family: ui-serif, "New York", Georgia, serif; font-weight: 600; line-height: 1.2; margin: 0; }
     h1 { font-size: min(clamp(2.375rem, 5.4vw, 3.875rem), 12vw); }
@@ -126,7 +126,7 @@
     .prose p { margin: 0 0 1rem; }
     .prose .lead { margin: 1rem 0 1.5rem; }
     .prose .small { margin-top: .75rem; }
-    .trailer { display: block; width: 100%; max-width: 300px; height: auto; aspect-ratio: 886 / 1920; background: #000;
+    .trailer { display: block; width: 100%; max-width: 300px; height: auto; aspect-ratio: 886 / 1920; object-fit: cover; background: #000;
                border-radius: 22px; border: 1px solid var(--edge); box-shadow: 0 14px 34px var(--shadow); }
     .facts { width: 100%; border-collapse: collapse; }
     .facts th, .facts td { text-align: left; vertical-align: top; padding: .55rem 0; border-bottom: 1px solid var(--line); }
@@ -137,9 +137,9 @@
     .press-shots { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 16px; margin: 0 0 1rem; }
     .press-shots a { display: block; }
     .press-shots img { display: block; width: 100%; border-radius: 14px; border: 1px solid var(--edge); }
-    .press-icon { display: block; width: 128px; height: 128px; }
+    .press-icon { display: block; width: 128px; height: 128px; border-radius: 28px; }
     @media (max-width: 36em) {
-      .facts th, .facts td { display: block; width: auto; padding-right: 0; }
+      .facts, .facts tbody, .facts tr, .facts th, .facts td { display: block; width: auto; padding-right: 0; }
       .facts th { border-bottom: 0; padding-bottom: 0; }
       .facts td { padding-top: .1rem; }
     }
