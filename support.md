@@ -11,17 +11,17 @@ Fragen, Fehler oder Wünsche? Schreib eine E-Mail an **[{{ site.contact_email }}
 
 Die App entsteht allein und in der Freizeit. Ich lese jede Nachricht, eine Antwort kann aber ein paar Tage dauern.
 
+## Rückmeldung aus der App {#rueckmeldung}
+
+Am einfachsten schreibst du aus der App: Einstellungen → **„Rückmeldung senden“**. Das öffnet eine vorbereitete E-Mail an {{ site.contact_email }}. Unten stehen schon App-Version, iOS-Version, Gerätemodell und Sprache; du siehst alles, bevor du sendest, und kannst es ändern. Schreib einfach darüber, worum es geht.
+
 ## Einen Fehler melden {#fehler}
 
-Damit ich den Fehler finden kann, schreib bitte dazu:
+Schreibst du ohne „Rückmeldung senden“, dann bitte mit diesen Angaben, damit ich den Fehler finden kann:
 
-- dein **iPhone-Modell** (z. B. iPhone 15 Pro),
-- die **iOS-Version** (Einstellungen → Allgemein → Info),
-- die **App-Version** – sie steht in der App ganz unten in den Einstellungen, etwa „Mahjong 0.8.1 (Build 9)“,
+- dein **iPhone- oder iPad-Modell** (z. B. iPhone 15 Pro oder iPad mini),
+- die **iOS- bzw. iPadOS-Version** (Einstellungen → Allgemein → Info),
+- die **App-Version** – sie steht in der App ganz unten in den Einstellungen, etwa „Thousand Steps 1.0.0 (Build 19)“,
 - und kurz, **was passiert ist**: Was hast du getan, was hast du erwartet, was kam stattdessen? Spielart und Level helfen, ein Bildschirmfoto auch.
-
-## Für TestFlight-Tester {#testflight}
-
-Wenn du die App über TestFlight testest, nutze lieber **„Beta-Feedback senden“** in TestFlight: Ein Bildschirmfoto aus der App teilst du dafür direkt mit TestFlight, oder du öffnest die App in TestFlight und tippst auf „Beta-Feedback senden“. So kommen Gerät und Version automatisch mit.
 
 Vorher lohnt ein Blick in die [Fragen]({{ '/fragen/' | relative_url }}) – manches ist dort schon beantwortet.

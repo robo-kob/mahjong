@@ -51,26 +51,44 @@ Original drawings for this app: the twelve animals of the Chinese zodiac as ink 
 
 Paw, bone, fish, carrot, apple, flowers and seasons are original drawings in the same style.
 
+### Fruit & Veg and Toys
+
+- **Images:** 84 images in the “Flat” style, 42 each for “Fruit & Veg” and “Toys”
+- **Author:** Microsoft Corporation ([Fluent Emoji](https://github.com/microsoft/fluentui-emoji))
+- **Source:** [microsoft/fluentui-emoji](https://github.com/microsoft/fluentui-emoji)
+- **License:** [MIT License](https://github.com/microsoft/fluentui-emoji/blob/main/LICENSE), Copyright (c) Microsoft Corporation. The app shows the full license text under “Licenses & Credits”.
+- **Changes:** each image is cropped tightly to its drawing so that all appear the same size on the tile; otherwise unchanged.
+
+### Old School
+
+Original drawings for this app: 42 motifs in the style of classic tattoo flash – bold outlines, flat colors, black shading, from swallow and rose to skull and pizza. No existing design was traced.
+
 ### Mix
 
-The Mix has no images of its own. It shows images from Birds, Space, Zodiac and Animals; their credits apply.
+The Mix has no images of its own. It shows images from Birds, Space, Zodiac, Animals, Fruit & Veg, Toys and Old School; their credits apply.
 
 ## Music {#music}
 
-Six tracks from [Pixabay Music](https://pixabay.com/music/) under the [Pixabay Content License](https://pixabay.com/service/license-summary/). For the app they were converted to AAC and leveled in loudness; otherwise they are unchanged.
+Five tracks from [Pixabay Music](https://pixabay.com/music/) under the [Pixabay Content License](https://pixabay.com/service/license-summary/). For the app they were converted to AAC and leveled in loudness; otherwise they are unchanged.
 
 | Title | Artist |
 |---|---|
 | [Zen Piano](https://pixabay.com/music/modern-classical-zen-piano-585966/) | MarloweMusic |
 | [Origami – Happy relaxing Japanese music](https://pixabay.com/music/modern-classical-origami-happy-relaxing-japanese-music-477183/) | HarumachiMusic |
 | [Peaceful Garden – Healing Light Piano for meditation, zen, landscapes](https://pixabay.com/music/meditationspiritual-peaceful-garden-healing-light-piano-for-meditation-zen-landscapes-112199/) | HarumachiMusic |
-| [Temples in the Mist](https://pixabay.com/music/modern-classical-temples-in-the-mist-342607/) | dferun |
 | [Dreamy Japanese Animation soundtrack](https://pixabay.com/music/world-dreamy-japanese-animation-soundtrack-438115/) | Yulius2Tudio |
 | [Dreamy Japanese Anime soundtrack](https://pixabay.com/music/world-dreamy-japanese-anime-soundtrack-438116/) | Yulius2Tudio |
 
 ## Sounds {#sounds}
 
-All game sounds – match tones, the win chime, the miss sound, the clacking of tiles, the tone for a full tray and the chimes at the Gate of Masters and at the end of the Master Trials – were created for this app. No third-party sound sources are used.
+The game sounds – match tones, the win chime, the miss sound, the clacking of tiles, the soft flip in “Pairs”, shuffling, building the board and the tone for a full tray – were created for this app: a script computes them from a fundamental and a few overtones, without third-party sound sources.
+
+Only the four festive sounds – at the Gate of Masters, for the Order of Mastery at the end of the Master Trials, for the Grandmaster and as thanks after a purchase – are original compositions built from single notes of real instruments:
+
+- **Source:** [Versilian Community Sample Library (VCSL)](https://github.com/sgossner/VCSL), Versilian Studios
+- **License:** [CC0 1.0 (public domain)](https://creativecommons.org/publicdomain/zero/1.0/)
+- **Instruments:** marimba, vibraphone, glockenspiel, tubular bell, gong, mark tree, hand chimes and the dan tranh zither
+- **Changes:** the notes were trimmed, tuned, mixed and given reverb.
 
 ## Design {#design}
 

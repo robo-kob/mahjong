@@ -51,26 +51,44 @@ Eigene Zeichnungen für diese App: die zwölf Tiere des chinesischen Tierkreises
 
 Pfote, Knochen, Fisch, Möhre, Apfel, Blumen und Jahreszeiten sind eigene Zeichnungen im gleichen Stil.
 
+### Obst & Gemüse und Spielsachen
+
+- **Motive:** 84 Motive im Stil „Flat“, je 42 für „Obst & Gemüse“ und „Spielsachen“
+- **Urheber:** Microsoft Corporation ([Fluent Emoji](https://github.com/microsoft/fluentui-emoji))
+- **Quelle:** [microsoft/fluentui-emoji](https://github.com/microsoft/fluentui-emoji)
+- **Lizenz:** [MIT-Lizenz](https://github.com/microsoft/fluentui-emoji/blob/main/LICENSE), Copyright (c) Microsoft Corporation. Den Lizenztext im Wortlaut zeigt die App unter „Lizenzen & Danksagung“.
+- **Änderungen:** Jedes Motiv ist eng auf seine Zeichnung beschnitten, damit alle gleich groß auf dem Stein stehen; sonst unverändert.
+
+### Old School
+
+Eigene Zeichnungen für diese App: 42 Motive im Stil klassischer Tätowier-Vorlagen – kräftige Kontur, flache Farben, schwarze Schatten, von Schwalbe und Rose bis Totenkopf und Pizza. Keine Vorlage wurde nachgezeichnet.
+
 ### Mix
 
-Der Mix hat keine eigenen Motive. Er zeigt Motive aus Vögel, Weltraum, Tierkreis und Tiere; es gelten deren Angaben.
+Der Mix hat keine eigenen Motive. Er zeigt Motive aus Vögel, Weltraum, Tierkreis, Tiere, Obst & Gemüse, Spielsachen und Old School; es gelten deren Angaben.
 
 ## Musik {#musik}
 
-Sechs Stücke von [Pixabay Music](https://pixabay.com/music/) unter der [Pixabay Content License](https://pixabay.com/service/license-summary/). Für die App wurden sie in das Format AAC umgewandelt und in der Lautstärke angeglichen; sonst sind sie unverändert.
+Fünf Stücke von [Pixabay Music](https://pixabay.com/music/) unter der [Pixabay Content License](https://pixabay.com/service/license-summary/). Für die App wurden sie in das Format AAC umgewandelt und in der Lautstärke angeglichen; sonst sind sie unverändert.
 
 | Titel | Künstler |
 |---|---|
 | [Zen Piano](https://pixabay.com/music/modern-classical-zen-piano-585966/) | MarloweMusic |
 | [Origami – Happy relaxing Japanese music](https://pixabay.com/music/modern-classical-origami-happy-relaxing-japanese-music-477183/) | HarumachiMusic |
 | [Peaceful Garden – Healing Light Piano for meditation, zen, landscapes](https://pixabay.com/music/meditationspiritual-peaceful-garden-healing-light-piano-for-meditation-zen-landscapes-112199/) | HarumachiMusic |
-| [Temples in the Mist](https://pixabay.com/music/modern-classical-temples-in-the-mist-342607/) | dferun |
 | [Dreamy Japanese Animation soundtrack](https://pixabay.com/music/world-dreamy-japanese-animation-soundtrack-438115/) | Yulius2Tudio |
 | [Dreamy Japanese Anime soundtrack](https://pixabay.com/music/world-dreamy-japanese-anime-soundtrack-438116/) | Yulius2Tudio |
 
 ## Klänge {#klaenge}
 
-Alle Spielklänge – Treffertöne, Siegklang, Fehlton, das Klacken der Steine, der Ton für die volle Ablage und die Tonfolgen am Tor der Meister und am Ende der Meisterprüfungen – sind für diese App selbst erzeugt. Es gibt keine fremden Klangquellen.
+Die Spielklänge – Treffertöne, Siegklang, Fehlton, das Klacken der Steine, das leise Umdrehen in „Paare finden“, Mischen, Aufbau und der Ton für die volle Ablage – sind für diese App selbst erzeugt: Ein Skript berechnet sie aus Grundton und Obertönen, ohne fremde Klangquellen.
+
+Nur die vier festlichen Klänge – am Tor der Meister, zum Orden am Ende der Meisterprüfungen, für den Großmeister und zum Dank nach einem Kauf – sind eigene Kompositionen aus einzelnen Tönen echter Instrumente:
+
+- **Quelle:** [Versilian Community Sample Library (VCSL)](https://github.com/sgossner/VCSL), Versilian Studios
+- **Lizenz:** [CC0 1.0 (gemeinfrei)](https://creativecommons.org/publicdomain/zero/1.0/)
+- **Instrumente:** Marimba, Vibraphon, Glockenspiel, Röhrenglocke, Gong, Mark Tree, Hand Chimes und die Zither Dan Tranh
+- **Änderungen:** Die Töne sind zugeschnitten, gestimmt, gemischt und mit Hall versehen.
 
 ## Gestaltung {#gestaltung}
 
