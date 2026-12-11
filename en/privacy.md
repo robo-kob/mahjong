@@ -36,11 +36,11 @@ The site itself sets no cookies, loads no fonts, scripts or content from other s
 
 If you write to me, I use your email address and the content of your message only to reply to you. I do not pass them on. I delete the message once the matter is settled and no retention obligation applies.
 
-## The App Store {#apple}
+## TestFlight and App Store {#apple}
 
-The app is distributed through Apple's App Store. Whatever Apple processes in doing so (for example when you download or buy the app) is governed by Apple's terms and [Apple's privacy policy](https://www.apple.com/legal/privacy/en-ww/).
+The app is distributed through Apple's App Store, test versions through TestFlight. Whatever Apple processes in doing so (for example when you download or buy the app) is governed by Apple's terms and [Apple's privacy policy](https://www.apple.com/legal/privacy/en-ww/).
 
-I receive crash and usage data via Apple only if you have agreed to share it in iOS (Settings → Privacy & Security → Analytics & Improvements). This data is not linked to your name.
+I receive crash and usage data via Apple only if you have agreed to share it in iOS (Settings → Privacy & Security → Analytics & Improvements). This data is not linked to your name. If you test via TestFlight, I also see what you send yourself via “Send Beta Feedback”. If I invite you to the test by email, I know your name and email address.
 
 ## Controller {#controller}
 
