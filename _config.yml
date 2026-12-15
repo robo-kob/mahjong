@@ -40,3 +40,4 @@ exclude:
   - .claude
   - .gitignore
   - auftraege
+  - tools
