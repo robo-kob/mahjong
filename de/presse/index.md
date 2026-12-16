@@ -25,7 +25,7 @@ alt: /press/
 <tr><th scope="row">Entwickler</th><td>robokob (Ein-Personen-Studio, Deutschland)</td></tr>
 <tr><th scope="row">Plattform</th><td>iPhone und iPad, ein Kauf für beide</td></tr>
 <tr><th scope="row">Systemvoraussetzung</th><td>iOS&nbsp;26 / iPadOS&nbsp;26 oder neuer</td></tr>
-<tr><th scope="row">Erscheinen</th><td>Ende Januar&nbsp;2027, Vorbestellung ab Mitte Januar</td></tr>
+<tr><th scope="row">Erscheinen</th><td>{% if site.app_store_state == 'live' %}jetzt erhältlich{% elsif site.app_store_state == 'preorder' %}Ende Januar&nbsp;2027 – jetzt vorbestellbar{% else %}Ende Januar&nbsp;2027, Vorbestellung ab Mitte Januar{% endif %}</td></tr>
 <tr><th scope="row">Kategorie</th><td>Spiele – Brett, Puzzle</td></tr>
 <tr><th scope="row">Sprachen</th><td>Deutsch, Englisch, Französisch, Italienisch, Spanisch, Portugiesisch (Brasilien)</td></tr>
 <tr><th scope="row">Spielarten</th><td>Klassisch, Klassisch mit Ablage, Triple Match, Shisen-Sho; dazu Paare finden und Freies Spiel</td></tr>
@@ -41,7 +41,7 @@ alt: /press/
 <tr><th scope="row">Größe</th><td>ca. <span class="nw">55&nbsp;MB</span></td></tr>
 <tr><th scope="row">Website</th><td><a href="{{ '/de/' | relative_url }}">{{ site.url }}</a></td></tr>
 <tr><th scope="row">Pressemappe</th><td><a href="{{ page.url | relative_url }}">{{ page.url | absolute_url }}</a></td></tr>
-<tr><th scope="row">App Store</th><td>{% if site.app_store_live %}<a href="{{ site.app_store_url }}">{{ site.app_store_url }}</a>{% else %}folgt{% endif %}</td></tr>
+<tr><th scope="row">App Store</th><td>{% if site.app_store_state == 'preorder' or site.app_store_state == 'live' %}<a href="{{ site.app_store_url }}">{{ site.app_store_url }}</a>{% else %}folgt{% endif %}</td></tr>
 <tr><th scope="row">Kontakt</th><td><a href="mailto:{{ site.contact_email }}">{{ site.contact_email }}</a></td></tr>
 <tr><th scope="row">Codes für Presse und Creator</th><td>auf Anfrage, ab Erscheinen</td></tr>
 </table>

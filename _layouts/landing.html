@@ -19,7 +19,7 @@
   <meta property="og:description" content="{{ page.description }}">
   <meta property="og:image" content="{{ '/assets/landing/' | append: lang | append: '/kopf.jpg' | absolute_url }}">
   <meta property="og:locale" content="{% if lang == 'en' %}en_US{% else %}de_DE{% endif %}">
-  {% if site.app_store_live and page.banner %}<meta name="apple-itunes-app" content="app-id={{ site.app_store_id }}">{% endif %}
+  {% if page.banner %}{% if site.app_store_state == 'preorder' or site.app_store_state == 'live' %}<meta name="apple-itunes-app" content="app-id={{ site.app_store_id }}">{% endif %}{% endif %}
   <style>
     :root {
       --bg: #f6f1e7; --band: #efe8da; --text: #1f2528; --muted: #4d5559; --soft: #5a6266;
